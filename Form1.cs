@@ -6,5 +6,20 @@ namespace project1
         {
             InitializeComponent();
         }
+
+        private void btSubmit_Click(object sender, EventArgs e)
+        {
+            
+            if (tbInputName.Text != "")
+            {
+                labelOutputName.Text = "Halo " + tbInputName.Text;
+            }
+            else
+            {
+                labelOutputName.Text = "Tolong isi nama";
+
+            }
+
+        }
     }
 }
